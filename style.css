@@ -1,0 +1,148 @@
+/* Universal */
+
+* {
+    margin: 0;
+}
+
+h1,
+h2 {
+    font-family: "Sofia", cursive;
+}
+
+p {
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: #f9b712;
+}
+
+/* Nav */
+
+nav {
+    background-color: #6d285c;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+nav h2 {
+    color: aliceblue;
+    font-size: 40px;
+    text-align: center;
+    padding: 10px;
+}
+
+nav p {
+    color: white;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* Introdução */
+
+#batata-introdução {
+    padding-top: 70px;
+    height: 100vh;
+    background-image: url(https://img.freepik.com/premium-vector/african-ethnic-tribal-clash-ornament-seamless-pattern-background-simple-hand-drawn-symbol-background_499817-1133.jpg?semt=ais_incoming&w=740&q=80);
+    background-repeat: no-repeat;
+    background-position: 0% 60%;
+    background-color: #f9b712;
+}
+
+#batata-introdução p,
+h1 {
+    text-align: center;
+    background-color: #00c1cb;
+    margin: 40px;
+    padding: 10px;
+    border-radius: 20px;
+}
+
+#batata-introdução h1 {
+    font-size: 40px;
+    color: white;
+    border: 3px solid white;
+}
+
+#batata-introdução p {
+    font-size: 20px;
+    color: black;
+    border: 3px solid black;
+    font-weight: bold;
+}
+
+/* Pagina */
+
+#batata {
+    background-color: #f9b712;
+    padding-bottom: 50px;
+}
+
+#livro img {
+    width: 300px;
+    height: 400px;
+    border-radius: 20px;
+    border: 5px solid #6d285c;
+    margin-left: 50px;
+}
+
+#batata .fotos {
+    display: flex;
+    justify-content: center;
+}
+
+#batata .fotos img {
+    width: 300px;
+    height: 300px;
+    border-radius: 20px;
+    border: 5px solid #6d285c;
+}
+
+#batata .nomes {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    font-size: 30px;
+    font-family: "Sofia", cursive;
+}
+
+#batata .descricao {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    font-size: 20px;
+    font-family: "Montserrat", sans-serif;
+    margin-bottom: 20px;
+}
+
+#batata .botao button {
+    padding: 30px;
+    font-size: 30px;
+    font-family: "Montserrat", sans-serif;
+    background-color: #00c1cb;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#batata .botao {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+}
+
+#batata .botao a {
+    text-decoration: none;
+    color: black;
+}
+
+/* Footer */
+
+footer {
+    background-color: #6d285c;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
